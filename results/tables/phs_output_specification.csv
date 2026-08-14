@@ -1,0 +1,7 @@
+measure,period,department_type,attendance_category,grouping,unit,update_frequency,status,source_release_date,method_version
+Monthly total,Month,Type 1,All,National,Count,Monthly,Reference and challenger,record with each update,freeze before prospective use
+Treating-Board share,Financial year,Type 1,All,Health Board,Proportion,Monthly review; annual summary,Service workload,record with each update,freeze before prospective use
+75-plus share,Financial year,Type 1,All,75 plus,Proportion,Monthly review; annual summary,Composition review,record with each update,freeze before prospective use
+Repeat share,Rolling year end,Type 1,At least two attendances,"Age, sex and deprivation",Proportion,When new rolling-year data appear,Composition review,record with each update,freeze before prospective use
+Ambulance-referral share,Financial year,Type 1,All,Age,Proportion,Monthly review; annual summary,Scenario benchmark,record with each update,freeze before prospective use
+Same-hospital-admission share,Financial year,Type 1,All,Age,Proportion,Monthly review; annual summary,Scenario benchmark,record with each update,freeze before prospective use

@@ -1,0 +1,2 @@
+selected_ets,residual_acf_lag1,ljung_box_p_12,ljung_box_p_24,largest_absolute_residual_month,largest_absolute_residual
+"ETS(A,N,A)",0.10804411221453997,0.0009257748417420836,1.8212748331637753e-05,2020-03-01,37115.9674259091

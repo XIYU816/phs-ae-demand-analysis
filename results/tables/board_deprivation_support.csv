@@ -1,0 +1,71 @@
+hbt,deprivation,age_sex_cells_present,complete_age_sex_support,subgroup_records,smallest_cell,cells_below_10,cells_below_50,health_board_name
+S08000015,1 (most deprived),12,True,24444,978,0,0,NHS Ayrshire and Arran
+S08000015,2,12,True,17194,638,0,0,NHS Ayrshire and Arran
+S08000015,3,12,True,11035,413,0,0,NHS Ayrshire and Arran
+S08000015,4,12,True,8135,250,0,0,NHS Ayrshire and Arran
+S08000015,5 (least deprived),12,True,7284,216,0,0,NHS Ayrshire and Arran
+S08000016,1 (most deprived),12,True,1669,67,0,0,NHS Borders
+S08000016,2,12,True,3758,140,0,0,NHS Borders
+S08000016,3,12,True,7910,261,0,0,NHS Borders
+S08000016,4,12,True,7277,213,0,0,NHS Borders
+S08000016,5 (least deprived),12,True,1949,77,0,0,NHS Borders
+S08000017,1 (most deprived),12,True,4029,160,0,0,NHS Dumfries and Galloway
+S08000017,2,12,True,10461,395,0,0,NHS Dumfries and Galloway
+S08000017,3,12,True,11411,405,0,0,NHS Dumfries and Galloway
+S08000017,4,12,True,4917,169,0,0,NHS Dumfries and Galloway
+S08000017,5 (least deprived),12,True,3079,97,0,0,NHS Dumfries and Galloway
+S08000019,1 (most deprived),12,True,9299,368,0,0,NHS Forth Valley
+S08000019,2,12,True,12816,494,0,0,NHS Forth Valley
+S08000019,3,12,True,8087,327,0,0,NHS Forth Valley
+S08000019,4,12,True,8146,308,0,0,NHS Forth Valley
+S08000019,5 (least deprived),12,True,7252,330,0,0,NHS Forth Valley
+S08000020,1 (most deprived),12,True,4106,151,0,0,NHS Grampian
+S08000020,2,12,True,12461,523,0,0,NHS Grampian
+S08000020,3,12,True,15035,620,0,0,NHS Grampian
+S08000020,4,12,True,20659,845,0,0,NHS Grampian
+S08000020,5 (least deprived),12,True,21360,827,0,0,NHS Grampian
+S08000022,1 (most deprived),12,True,4459,193,0,0,NHS Highland
+S08000022,2,12,True,8984,364,0,0,NHS Highland
+S08000022,3,12,True,13375,462,0,0,NHS Highland
+S08000022,4,12,True,13706,452,0,0,NHS Highland
+S08000022,5 (least deprived),12,True,4472,172,0,0,NHS Highland
+S08000024,1 (most deprived),12,True,27238,883,0,0,NHS Lothian
+S08000024,2,12,True,37527,1534,0,0,NHS Lothian
+S08000024,3,12,True,28313,1177,0,0,NHS Lothian
+S08000024,4,12,True,28217,1172,0,0,NHS Lothian
+S08000024,5 (least deprived),12,True,34750,1569,0,0,NHS Lothian
+S08000025,1 (most deprived),10,False,46,1,8,10,NHS Orkney
+S08000025,2,12,True,671,23,0,5,NHS Orkney
+S08000025,3,12,True,1506,45,0,2,NHS Orkney
+S08000025,4,12,True,2310,74,0,0,NHS Orkney
+S08000025,5 (least deprived),12,True,627,24,0,8,NHS Orkney
+S08000026,1 (most deprived),9,False,44,1,7,9,NHS Shetland
+S08000026,2,12,True,268,8,2,12,NHS Shetland
+S08000026,3,12,True,1592,45,0,1,NHS Shetland
+S08000026,4,12,True,3324,118,0,0,NHS Shetland
+S08000026,5 (least deprived),12,True,90,2,10,12,NHS Shetland
+S08000028,1 (most deprived),8,False,26,1,8,8,NHS Western Isles
+S08000028,2,12,True,1013,36,0,2,NHS Western Isles
+S08000028,3,12,True,2627,87,0,0,NHS Western Isles
+S08000028,4,12,True,411,16,0,10,NHS Western Isles
+S08000028,5 (least deprived),12,True,68,1,10,12,NHS Western Isles
+S08000029,1 (most deprived),12,True,14671,590,0,0,NHS Fife
+S08000029,2,12,True,12676,519,0,0,NHS Fife
+S08000029,3,12,True,9795,358,0,0,NHS Fife
+S08000029,4,12,True,7058,255,0,0,NHS Fife
+S08000029,5 (least deprived),12,True,7018,267,0,0,NHS Fife
+S08000030,1 (most deprived),12,True,14177,443,0,0,NHS Tayside
+S08000030,2,12,True,10976,468,0,0,NHS Tayside
+S08000030,3,12,True,13274,584,0,0,NHS Tayside
+S08000030,4,12,True,16822,806,0,0,NHS Tayside
+S08000030,5 (least deprived),12,True,10714,597,0,0,NHS Tayside
+S08000031,1 (most deprived),12,True,98616,3521,0,0,NHS Greater Glasgow and Clyde
+S08000031,2,12,True,41907,1747,0,0,NHS Greater Glasgow and Clyde
+S08000031,3,12,True,30764,1448,0,0,NHS Greater Glasgow and Clyde
+S08000031,4,12,True,29048,1178,0,0,NHS Greater Glasgow and Clyde
+S08000031,5 (least deprived),12,True,31787,1334,0,0,NHS Greater Glasgow and Clyde
+S08000032,1 (most deprived),12,True,38317,1450,0,0,NHS Lanarkshire
+S08000032,2,12,True,36579,1239,0,0,NHS Lanarkshire
+S08000032,3,12,True,23841,832,0,0,NHS Lanarkshire
+S08000032,4,12,True,18395,641,0,0,NHS Lanarkshire
+S08000032,5 (least deprived),12,True,12496,441,0,0,NHS Lanarkshire

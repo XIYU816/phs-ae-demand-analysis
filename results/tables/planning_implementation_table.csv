@@ -1,0 +1,6 @@
+planning_question,recommended_metric,baseline,update_frequency,escalation_rule
+National monthly workload,Monthly Type 1 attendance and forecast error,Previous-year value; ETS and Theta challengers,Monthly,Compare frozen methods as new months arrive; PHS to set any action threshold
+Service geography,Treating-Board attendance count and share,Financial year 2024/25 distribution,Monthly refresh; annual summary,Review when workload shares change; do not treat as resident risk
+Recurrent use and deprivation,Age-sex standardised Q1 and Q5 repeat shares,Rolling year ending April 2026,Each rolling-year release,Use sustained changes to select groups for further service review
+Age-related service pressure,75+ share and age-specific referral/discharge percentages,2024/25 service profile,Monthly age mix; annual profile refresh,Run a scenario when composition changes; PHS judges operational importance
+Forecast complexity,MAE and RMSE against the previous-year reference,Previous-year reference,Monthly as new outcomes arrive,Adopt stratification only after a PHS-defined prospective criterion is met

@@ -1,0 +1,13 @@
+age,sex,population,population_reference
+Under 18,Female,496646,NRS mid-2024 estimate
+Under 18,Male,522967,NRS mid-2024 estimate
+18-24,Female,235977,NRS mid-2024 estimate
+18-24,Male,233845,NRS mid-2024 estimate
+25-39,Female,556780,NRS mid-2024 estimate
+25-39,Male,531743,NRS mid-2024 estimate
+40-64,Female,942955,NRS mid-2024 estimate
+40-64,Male,887111,NRS mid-2024 estimate
+65-74,Female,318829,NRS mid-2024 estimate
+65-74,Male,292593,NRS mid-2024 estimate
+75 plus,Female,300553,NRS mid-2024 estimate
+75 plus,Male,226901,NRS mid-2024 estimate

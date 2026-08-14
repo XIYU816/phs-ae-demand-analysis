@@ -1,0 +1,13 @@
+age,sex,number_of_attendances,observed_rank,count_if_all_unknown_assigned,rank_if_all_unknown_assigned
+18-24,Female,57690,11,85582,9
+18-24,Male,52578,12,80470,9
+25-39,Female,122285,5,150177,4
+25-39,Male,119385,6,147277,4
+40-64,Female,180458,2,208350,1
+40-64,Male,184402,1,212294,1
+65-74,Female,67929,10,95821,8
+65-74,Male,68025,9,95917,8
+75 plus,Female,111900,7,139792,5
+75 plus,Male,87052,8,114944,7
+Under 18,Female,140701,4,168593,4
+Under 18,Male,174065,3,201957,1
